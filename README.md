@@ -1,27 +1,17 @@
 # Exercicios de Linguagem C
 
-Repositório com exercícios, trabalhos e implementações desenvolvidos durante a graduação. Cada pasta representa uma disciplina ou um grupo de estudos; os arquivos numerados são exercícios independentes, enquanto os arquivos com nomes descritivos normalmente implementam uma técnica específica.
+Repositório com exercícios, trabalhos e implementações desenvolvidos durante a graduação. Cada pasta representa uma disciplina ou um grupo de estudos; cada arquivo tem o nome do problema que resolve.
 
 ## Guia do repositório
 
 ### `programacao-1/`
 
-Exercícios introdutórios de programação em C, organizados em listas. Trabalham fundamentos como entrada e saída, tipos básicos, operadores, condicionais, laços, funções, vetores, matrizes, strings e recursão.
-
-- `lista-01/`, `lista-02/` e demais listas: cada `exercicio-XX.c` é um programa independente para resolver um problema específico.
-- `fibonacci.c`: exemplo isolado relacionado ao cálculo da sequência de Fibonacci.
-- Arquivos com extensões como `exercicio-06.1.c` e `exercicio-06.2.c`: variações ou etapas diferentes do mesmo exercício.
+Fundamentos de programação em C. Cada pasta é um assunto e cada arquivo, um programa com o nome do problema que resolve: `entrada-saida-e-calculos/`, `condicionais/`, `lacos-de-repeticao/`, `vetores/`, `matrizes/`, `funcoes/` e `strings-structs-e-ordenacao/`.
 
 ### `estruturas-de-dados-1/`
 
-Implementações das primeiras estruturas lineares e exercícios de manipulação de memória.
-
-- `exercicios-praticos/`: uso e teste das estruturas implementadas.
-- `listaestatica.c` e `listaestatica.h`: lista baseada em vetor, com operações de criação, inserção, remoção, consulta e exibição.
-- `circular.c`: implementação de uma lista circular.
-- `main.c`: programa de teste das operações da disciplina.
-
-Os arquivos `.h` contêm as declarações públicas das funções; os `.c` contêm as implementações e os programas de teste.
+- `revisao-vetores-funcoes-e-ponteiros/`: exercícios de revisão antes das estruturas lineares.
+- `lista-estatica-e-circular/`: `listaestatica.c`/`.h` (lista baseada em vetor), `circular.c` (lista circular) e `main.c` (programa de teste).
 
 ### `estruturas-de-dados-2/`
 
@@ -71,15 +61,15 @@ No Windows com MinGW, o executável normalmente será `programa.exe`.
 Entre na pasta do exercício, compile o arquivo que contém `main` e execute o binário gerado. Por exemplo:
 
 ```bash
-cd programacao-1/lista-01
-gcc exercicio-01.c -Wall -Wextra -o exercicio-01
-./exercicio-01
+cd programacao-1/entrada-saida-e-calculos
+gcc area-do-quadrado.c -Wall -Wextra -o area-do-quadrado
+./area-do-quadrado
 ```
 
 Arquivos que implementam apenas funções, como `listaestatica.c`, devem ser compilados junto com o programa de teste correspondente. Por exemplo:
 
 ```bash
-cd estruturas-de-dados-1/exercicios-praticos
+cd estruturas-de-dados-1/lista-estatica-e-circular
 gcc main.c listaestatica.c -Wall -Wextra -o listaestatica
 ./listaestatica
 ```
@@ -96,5 +86,5 @@ Os projetos de computação gráfica possuem instruções próprias em seus READ
 ## Convenções
 
 - Os arquivos-fonte usam a extensão `.c` e os cabeçalhos compartilhados usam `.h`.
-- Exercícios numerados seguem o padrão `exercicio-01.c`, `exercicio-02.c` etc.
+- Pastas e arquivos levam o nome do assunto ou do problema, sem numeração.
 - Arquivos gerados pela compilação, como executáveis e arquivos objeto, não devem ser versionados.
