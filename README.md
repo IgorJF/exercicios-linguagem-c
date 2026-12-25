@@ -13,6 +13,8 @@ Fundamentos de programação em C. Cada pasta é um assunto e cada arquivo, um p
 - `revisao-vetores-funcoes-e-ponteiros/`: exercícios de revisão antes das estruturas lineares.
 - `lista-estatica-e-circular/`: `listaestatica.c`/`.h` (lista baseada em vetor), `circular.c` (lista circular) e `main.c` (programa de teste).
 
+- `lista-simplesmente-encadeada/`: inserção no início, busca e liberação da memória.
+
 ### `estruturas-de-dados-2/`
 
 Implementações e comparações de algoritmos clássicos de busca e ordenação sobre vetores.
